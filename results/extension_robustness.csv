@@ -1,0 +1,49 @@
+method,32k premium,32k bits/char,Tekken premium,Tekken bits/char,test,order
+Original,6.015,4.139,2.541,3.186,TALPCo (everyday),2
+Missing characters only,3.919,3.663,,,TALPCo (everyday),2
++ 256 syllables,2.304,3.045,1.974,3.02,TALPCo (everyday),2
+"+ 1,024 syllables",1.728,2.775,1.61,2.792,TALPCo (everyday),2
+"+ 1,024 BPE pieces",1.648,2.822,1.56,2.855,TALPCo (everyday),2
+"+ 4,096 BPE pieces",1.373,2.838,1.305,2.864,TALPCo (everyday),2
+Original,6.015,3.723,2.541,2.976,TALPCo (everyday),3
+Missing characters only,3.919,3.093,,,TALPCo (everyday),3
++ 256 syllables,2.304,2.833,1.974,2.874,TALPCo (everyday),3
+"+ 1,024 syllables",1.728,2.735,1.61,2.777,TALPCo (everyday),3
+"+ 1,024 BPE pieces",1.648,2.77,1.56,2.821,TALPCo (everyday),3
+"+ 4,096 BPE pieces",1.373,2.834,1.305,2.879,TALPCo (everyday),3
+Original,6.015,3.241,2.541,2.906,TALPCo (everyday),4
+Missing characters only,3.919,2.907,,,TALPCo (everyday),4
++ 256 syllables,2.304,2.815,1.974,2.882,TALPCo (everyday),4
+"+ 1,024 syllables",1.728,2.768,1.61,2.817,TALPCo (everyday),4
+"+ 1,024 BPE pieces",1.648,2.787,1.56,2.838,TALPCo (everyday),4
+"+ 4,096 BPE pieces",1.373,2.857,1.305,2.906,TALPCo (everyday),4
+Original,6.015,3.046,2.541,2.928,TALPCo (everyday),5
+Missing characters only,3.919,2.884,,,TALPCo (everyday),5
++ 256 syllables,2.304,2.821,1.974,2.904,TALPCo (everyday),5
+"+ 1,024 syllables",1.728,2.797,1.61,2.848,TALPCo (everyday),5
+"+ 1,024 BPE pieces",1.648,2.814,1.56,2.863,TALPCo (everyday),5
+"+ 4,096 BPE pieces",1.373,2.881,1.305,2.93,TALPCo (everyday),5
+Original,8.438,3.983,3.395,2.853,NTREX lines 1501+,2
+Missing characters only,5.557,3.453,,,NTREX lines 1501+,2
++ 256 syllables,2.987,2.649,2.767,2.596,NTREX lines 1501+,2
+"+ 1,024 syllables",2.313,2.376,2.337,2.386,NTREX lines 1501+,2
+"+ 1,024 BPE pieces",2.047,2.359,2.123,2.378,NTREX lines 1501+,2
+"+ 4,096 BPE pieces",1.639,2.334,1.715,2.353,NTREX lines 1501+,2
+Original,8.438,3.586,3.395,2.487,NTREX lines 1501+,3
+Missing characters only,5.557,2.861,,,NTREX lines 1501+,3
++ 256 syllables,2.987,2.332,2.767,2.33,NTREX lines 1501+,3
+"+ 1,024 syllables",2.313,2.215,2.337,2.253,NTREX lines 1501+,3
+"+ 1,024 BPE pieces",2.047,2.257,2.123,2.291,NTREX lines 1501+,3
+"+ 4,096 BPE pieces",1.639,2.331,1.715,2.355,NTREX lines 1501+,3
+Original,8.438,2.987,3.395,2.379,NTREX lines 1501+,4
+Missing characters only,5.557,2.56,,,NTREX lines 1501+,4
++ 256 syllables,2.987,2.277,2.767,2.314,NTREX lines 1501+,4
+"+ 1,024 syllables",2.313,2.231,2.337,2.27,NTREX lines 1501+,4
+"+ 1,024 BPE pieces",2.047,2.269,2.123,2.301,NTREX lines 1501+,4
+"+ 4,096 BPE pieces",1.639,2.346,1.715,2.369,NTREX lines 1501+,4
+Original,8.438,2.704,3.395,2.386,NTREX lines 1501+,5
+Missing characters only,5.557,2.413,,,NTREX lines 1501+,5
++ 256 syllables,2.987,2.264,2.767,2.325,NTREX lines 1501+,5
+"+ 1,024 syllables",2.313,2.25,2.337,2.287,NTREX lines 1501+,5
+"+ 1,024 BPE pieces",2.047,2.282,2.123,2.313,NTREX lines 1501+,5
+"+ 4,096 BPE pieces",1.639,2.354,1.715,2.377,NTREX lines 1501+,5

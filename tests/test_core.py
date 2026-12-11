@@ -45,3 +45,37 @@ def test_trained_tokenizer_reaches_its_vocab_size():
 
     lines = [f"sentence number {i} about topic {i % 7}" for i in range(300)]
     assert train_bpe(lines, vocab_size=300).get_piece_size() == 300
+
+
+def test_syllable_splitter_is_lossless_and_keeps_stacks_together():
+    from burmese_tokens.syllables import segments
+
+    for text in ["ကမ္ဘာ", "ပြဿနာ", "မစ္စတာ ၂၀၁၉။ AI"]:
+        assert "".join(segments(text)) == text
+    assert segments("ပြဿနာ") == ["ပြဿ", "နာ"]
+    assert segments("ကမ္ဘာ") == ["ကမ္ဘာ"]
+
+
+def test_extended_tokenizers_are_lossless_and_leave_english_alone():
+    from burmese_tokens.extension import extend_sentencepiece, extend_tekken, missing_characters
+    from burmese_tokens.tokenizers import encode, load_mistral
+
+    burmese, english = "ကျေးဇူးတင်ပါတယ်", "Thank you very much."
+    sp = load_mistral("Mistral 32k (SentencePiece)")._model
+    extended = extend_sentencepiece(sp, missing_characters(sp) + ["ကျေး", "ဇူး"])
+    assert extended.decode(extended.encode(burmese)) == burmese
+    assert extended.encode(english) == sp.encode(english)
+    assert len(extended.encode(burmese)) < len(sp.encode(burmese))
+
+    tekken = load_mistral("Mistral Tekken 131k (BPE)")
+    cut = extend_tekken(tekken, ["ကျေး", "ဇူး"])
+    assert cut(english) == encode(tekken, english)
+    assert cut("ကျေးဇူး") == ["ကျေး", "ဇူး"]
+
+
+def test_kneser_ney_probabilities_sum_to_one():
+    from burmese_tokens.lm import KneserNey
+
+    lm = KneserNey([list("abcab"), list("bca")], vocab_size=5)  # a, b, c, d, </s>
+    for history in [("a", "b"), ("c", "d"), ("<s>", "<s>")]:
+        assert abs(sum(lm.prob(history, w) for w in "abcd") + lm.prob(history, "</s>") - 1) < 1e-9

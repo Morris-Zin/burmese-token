@@ -59,3 +59,28 @@ def share_curve(sweep: pd.DataFrame, path: Path) -> None:
     _clean(ax)
     fig.tight_layout()
     fig.savefig(path, dpi=160)
+
+
+def extension_tradeoff(rows: pd.DataFrame, path: Path) -> None:
+    """Premium against bits per character, one panel per tokenizer."""
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.8), sharey=True)
+    for ax, label in zip(axes, ["32k", "Tekken"]):
+        data = rows.dropna(subset=[f"{label} premium"])
+        x, y = data[f"{label} premium"], data[f"{label} bits/char"]
+        for (method, xi, yi) in zip(data["method"], x, y):
+            color = COLORS[1] if method == "Original" else COLORS[2] if "syllables" in method else COLORS[0]
+            ax.scatter(xi, yi, color=color, s=40, zorder=3)
+            offset, align = ((-6, 9), "left") if "4,096" in method else ((7, -12), "left") \
+                if "syllables" in method else ((-7, -3), "right") if "BPE" in method else ((6, 4), "left")
+            ax.annotate(method.replace("+ ", ""), (xi, yi), textcoords="offset points", xytext=offset,
+                        ha=align, fontsize=7.5, color=INK)
+        ax.set_title(f"Mistral {label}", loc="left", fontsize=10, color=INK)
+        ax.set_xlabel("Burmese token premium (lower is cheaper)")
+        ax.set_xlim(left=0 if x.max() > 4 else 0.6, right=x.max() * 1.35)
+        ax.set_ylim(bottom=2.6)
+        _clean(ax)
+    axes[0].set_ylabel("Bits per character (lower is better)")
+    fig.suptitle("Adding Burmese tokens cuts tokens without making text harder to predict",
+                 x=0.01, ha="left", fontsize=11, color=INK)
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)

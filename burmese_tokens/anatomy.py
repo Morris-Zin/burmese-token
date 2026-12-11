@@ -1,17 +1,11 @@
 """Why Burmese costs more: how a tokenizer cuts up Burmese syllables."""
 import re
 
-import pyidaungsu
-
 from .data import Corpus
+from .syllables import MYANMAR, syllables
 from .tokenizers import encode, token_bytes
 
-MYANMAR = re.compile("[က-႟]")
 ENGLISH_WORD = re.compile(r"[A-Za-z0-9]+")
-
-
-def syllables(text: str) -> list[str]:
-    return [s for s in pyidaungsu.tokenize(text, form="syllable") if MYANMAR.search(s)]
 
 
 def is_fragment(piece: bytes) -> bool:
