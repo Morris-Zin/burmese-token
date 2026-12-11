@@ -57,6 +57,10 @@ Tokens are chosen on NTREX news and measured on TALPCo everyday sentences, which
 
 What this does and doesn't prove: the check shows that the shorter token sequences are at least as learnable as the originals for a model trained from scratch on them. It doesn't show that an existing model like Mistral 7B keeps its quality after extension, because the new tokens start with untrained embeddings. Yamaguchi et al. (below) show that a small amount of adaptation recovers performance for added tokens, including for Burmese; testing that on a neural model is the next step.
 
+## Related study: reading Zawgyi out of a tokenizer
+
+[`tokenizer_archaeology/`](tokenizer_archaeology/) asks whether a tokenizer's vocabulary reveals how much of its training text was Zawgyi. Read off mT5's tokenizer alone, the Zawgyi share of its Burmese comes out at 69% (95% interval 68 to 71%). Detectors flag 68.6 to 69.8% of mC4 Burmese lines as Zawgyi, and mC4 is the corpus mT5 was trained on. MADLAD-400, which converted Zawgyi before training, reads 1 to 2%. The study has its own code, requirements and 5 tests, which `pytest` at the top level also runs.
+
 ## How it's measured
 
 - **Premium:** total Burmese tokens divided by total English tokens on aligned sentence pairs. The per-sentence median and quartiles are in `results/premiums.csv`.

@@ -1,0 +1,7 @@
+sentencepiece==0.2.1
+mistral-common==1.13.1
+myanmartools==1.2.1
+python-myanmar==1.10.0
+matplotlib==3.11.2
+protobuf
+pytest
