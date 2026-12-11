@@ -1,0 +1,5 @@
+unit,English,Burmese (Unicode),Burmese (Zawgyi),"premium, Unicode","premium, Zawgyi",median per-sentence premium
+Characters,247730,314288,311854,1.27,1.26,1.28
+UTF-8 bytes,247755,875258,867956,3.53,3.5,3.58
+Mistral v1 (32k vocab),58482,464206,530560,7.94,9.07,8.0
+Mistral Tekken (131k vocab),53975,173923,279032,3.22,5.17,3.25
