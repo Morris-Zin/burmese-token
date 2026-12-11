@@ -1,0 +1,13 @@
+,corpus,english,burmese,premium,median,q1,q3
+Characters (code points),NTREX-128 (news),247708.0,314266.0,1.27,1.28,1.13,1.45
+UTF-8 bytes,NTREX-128 (news),247733.0,875236.0,3.53,3.58,3.12,4.08
+Mistral 32k (SentencePiece),NTREX-128 (news),58475.0,464199.0,7.94,8.0,6.81,9.43
+Mistral Tekken 131k (BPE),NTREX-128 (news),53969.0,173917.0,3.22,3.25,2.8,3.79
+Characters (code points),NTREX-128 (news) as shipped,247708.0,311832.0,1.26,1.26,1.12,1.43
+UTF-8 bytes,NTREX-128 (news) as shipped,247733.0,867934.0,3.5,3.55,3.09,4.05
+Mistral 32k (SentencePiece),NTREX-128 (news) as shipped,58475.0,530553.0,9.07,9.13,7.71,10.81
+Mistral Tekken 131k (BPE),NTREX-128 (news) as shipped,53969.0,279026.0,5.17,5.18,4.4,6.1
+Characters (code points),TALPCo (everyday),52441.0,51058.0,0.97,0.97,0.81,1.18
+UTF-8 bytes,TALPCo (everyday),52447.0,146498.0,2.79,2.8,2.32,3.4
+Mistral 32k (SentencePiece),TALPCo (everyday),13375.0,80455.0,6.02,6.08,5.0,7.28
+Mistral Tekken 131k (BPE),TALPCo (everyday),12898.0,32779.0,2.54,2.52,2.11,3.12

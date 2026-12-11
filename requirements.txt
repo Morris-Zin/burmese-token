@@ -1,5 +1,7 @@
 mistral-common[sentencepiece]
+sentencepiece
 myanmartools
 pyidaungsu
 pandas
 matplotlib
+pytest

@@ -1,0 +1,5 @@
+,,tokens per Burmese syllable,tokens per English word,fragment share,Myanmar characters seen,characters with their own token
+NTREX-128 (news),Mistral 32k (SentencePiece),4.78,1.35,0.51,74.0,17.0
+NTREX-128 (news),Mistral Tekken 131k (BPE),1.79,1.25,0.19,74.0,54.0
+TALPCo (everyday),Mistral 32k (SentencePiece),4.64,1.24,0.52,54.0,17.0
+TALPCo (everyday),Mistral Tekken 131k (BPE),1.89,1.19,0.22,54.0,44.0
