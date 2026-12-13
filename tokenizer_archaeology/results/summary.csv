@@ -1,0 +1,10 @@
+tokenizer,type,vocab_size,burmese_tokens_used,zawgyi_only_tokens,zawgyi_only_pct,tokens_per_sentence_unicode,tokens_per_sentence_zawgyi,fertility_ratio_zawgyi_over_unicode,estimated_zawgyi_share_median,ci95_low,ci95_high,words_preferring_zawgyi,words_compared,words_single_piece
+mT5,UNIGRAM,250100,5217,1049,20.1,30.8,29.3,0.95,0.692,0.679,0.714,428,500,420
+umT5,UNIGRAM,256000,2956,45,1.5,48.4,48.7,1.006,0.498,0.485,0.513,244,500,154
+MADLAD-400 256k,UNIGRAM,256000,4348,166,3.8,31.3,38.6,1.234,0.015,0.002,0.043,31,500,368
+MADLAD-400 128k,UNIGRAM,128000,3551,96,2.7,34.7,41.7,1.199,0.01,0.002,0.054,36,500,298
+Gemma 2,BPE,256000,2767,0,0.0,75.0,89.2,1.189,,,,,,
+Gemma 3,BPE,262144,3131,0,0.0,39.1,72.4,1.853,,,,,,
+Gemma 4,BPE,262144,3131,0,0.0,39.1,72.4,1.853,,,,,,
+Mistral v1 (32k),BPE,32000,2461,0,0.0,142.0,160.8,1.132,,,,,,
+Mistral Tekken (131k),BPE,131072,2861,0,0.0,55.7,85.6,1.536,,,,,,
